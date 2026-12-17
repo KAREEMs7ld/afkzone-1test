@@ -1,0 +1,15 @@
+# The AFK zone is saved here automatically by /setafkzone
+# afk-zone:
+#   world: world
+#   x: 0.5
+#   y: 64.0
+#   z: 0.5
+#   yaw: 0.0
+#   pitch: 0.0
+
+messages:
+  teleported: "&aYou were teleported to the AFK zone."
+  no-zone: "&cThe AFK zone has not been set yet."
+  zone-set: "&aAFK zone set to your current location."
+  world-missing: "&cThe AFK zone world is not loaded."
+  players-only: "&cOnly players can use this command."

@@ -1,0 +1,21 @@
+name: AfkZone
+version: '${project.version}'
+main: me.afkzone.AfkZonePlugin
+api-version: '26.2'
+description: /afk teleports you to the AFK zone, /setafkzone sets it (OP only)
+commands:
+  afk:
+    description: Teleport to the AFK zone
+    usage: /afk
+    permission: afkzone.use
+  setafkzone:
+    description: Set the AFK zone to your current location
+    usage: /setafkzone
+    permission: afkzone.set
+permissions:
+  afkzone.use:
+    description: Use /afk
+    default: true
+  afkzone.set:
+    description: Use /setafkzone
+    default: op
